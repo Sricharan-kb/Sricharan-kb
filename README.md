@@ -4,7 +4,6 @@ Undergraduate student specializing in Data Science, with a minor in Economics.
 Areas of interest:
 
 - Artificial Intelligence and data-driven systems 
-- Economic modeling and development economics  
 - Geospatial analytics and urban systems   
 - Football analytics 
 
